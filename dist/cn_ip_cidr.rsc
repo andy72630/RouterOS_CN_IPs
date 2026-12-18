@@ -2518,7 +2518,6 @@
 :do {add address=103.205.136.0/22 list=CN} on-error={}
 :do {add address=103.205.158.64/26 list=CN} on-error={}
 :do {add address=103.205.158.128/25 list=CN} on-error={}
-:do {add address=103.205.162.0/24 list=CN} on-error={}
 :do {add address=103.205.188.0/22 list=CN} on-error={}
 :do {add address=103.205.192.0/21 list=CN} on-error={}
 :do {add address=103.205.200.0/22 list=CN} on-error={}
